@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments / downloaded engines
+venv/
+.venv/
+
+# Model packs and models (downloaded on user command, never committed)
+*.tzf
+*.tzf.gz
+*.bin
+*.gguf
+models/
+tinyasr/
+
+# User data: recordings, history, settings, logs, backups
+*.wav
+*.mp3
+*.db
+*.sqlite*
+*.log
+settings.json
+history.*
+audio/
+backups/
+
+# Secrets — never commit tokens or credentials
+.env
+*.env
+*secret*
+*token*
+*.pem
+*.key
+id_rsa*
+
+# OS / editor noise
+.DS_Store
+*~
+*.swp
+.idea/
+.vscode/

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=VoiceMint
+Comment=Local voice typing — speak, get text, nothing leaves your machine
+Exec=voicemint
+Icon=voicemint
+Terminal=false
+Categories=Utility;AudioVideo;Accessibility;
+Keywords=voice;typing;dictation;whisper;speech;transcribe;
+StartupNotify=true
